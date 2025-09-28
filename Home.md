@@ -9,5 +9,4 @@ Welcome to the LazySnaffler documentation! This wiki provides comprehensive guid
 3. **Analyze**: Use the interactive dashboard to review findings
 4. **Export**: Generate reports from your analysis
 
-## Getting Started
 
